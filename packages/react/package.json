@@ -1,0 +1,49 @@
+{
+  "name": "@sic-vj/react",
+  "version": "0.1.0",
+  "description": "React hooks for SIC-VJ — spring potential wells, typed CSS tokens, and physics-buffered LLM stream text rendering (useSicStream, SicText).",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "react",
+    "hooks",
+    "spring",
+    "animation",
+    "llm",
+    "streaming",
+    "ai-chat",
+    "typewriter",
+    "sic-vj"
+  ],
+  "author": "Andwar Cheng (鄭安驊)",
+  "license": "SEE LICENSE IN LICENSE",
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17",
+    "@sic-vj/core": "^0.1.0"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Endwar116/sic-vj.git",
+    "directory": "packages/react"
+  },
+  "homepage": "https://github.com/Endwar116/sic-vj#readme"
+}

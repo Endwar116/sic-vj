@@ -1,0 +1,17 @@
+{
+  "name": "sic-vj",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SIC-VJ monorepo — a governed visual protocol.",
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "packages/react"
+  ],
+  "scripts": {
+    "test": "node test/anchors.test.mjs",
+    "anchors": "node test/anchors.test.mjs"
+  },
+  "author": "Andwar Cheng (鄭安驊)",
+  "license": "SEE LICENSE IN LICENSE"
+}

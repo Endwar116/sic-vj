@@ -1,0 +1,8 @@
+{
+  "name": "@sic-vj/governance",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SIC-VJ governance layer — schema gate, hash-chain audit, drift metering, and anchor conformance for AI-generated visual state. Commercial license required.",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Andwar Cheng (鄭安驊)"
+}

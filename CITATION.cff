@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use SIC-VJ in your research, please cite it as below."
+type: software
+title: "SIC-VJ: A Governed Visual Protocol — Spring Potential-Well Physics for Continuous Rendering of Discrete Semantic State"
+version: 0.1.0
+date-released: 2026-07-28
+authors:
+  - family-names: "Cheng"
+    given-names: "Andwar"
+    alias: "鄭安驊"
+repository-code: "https://github.com/Endwar116/sic-vj"
+license: BSL-1.1
+keywords:
+  - spring physics
+  - animation
+  - LLM streaming
+  - potential well
+  - CSS typed custom properties
+  - semantic rendering
+abstract: >-
+  SIC-VJ renders discrete semantic state changes as continuous physical
+  trajectories. A state change relocates a potential well; position is produced
+  solely by frame-by-frame spring integration, yielding interruption continuity,
+  an impulse event channel, and physics-filtered jitter for LLM token streams.
+  Behavior is fixed by 12 executable anchor tests (impulse law, velocity-preserving
+  retarget, integrator convergence, stream causality gate).

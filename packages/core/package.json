@@ -1,0 +1,48 @@
+{
+  "name": "@sic-vj/core",
+  "version": "0.1.0",
+  "description": "Physics and state-surface layer of SIC-VJ — a governed visual protocol. Spring potential wells, typed CSS tokens, computed readback, and LLM stream rendering. Zero dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./spring": "./src/spring.js",
+    "./tokens": "./src/tokens.js",
+    "./stream": "./src/stream.js"
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "animation",
+    "spring",
+    "physics",
+    "css-houdini",
+    "custom-properties",
+    "llm",
+    "streaming",
+    "typewriter",
+    "protocol",
+    "sic-vj"
+  ],
+  "author": "Andwar Cheng (鄭安驊)",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Endwar116/sic-vj.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://github.com/Endwar116/sic-vj#readme"
+}
