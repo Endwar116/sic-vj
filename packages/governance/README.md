@@ -80,8 +80,12 @@ SIC-VJ 採 open-core 分層：
 - 想把平滑串流呈現、中斷連續、一致互動手感整合進現有產品（← 這是現在就能做的）
 - 對「視覺治理與溯源」這個問題空間有共同痛點，想一起討論規格方向
 - 有興趣在治理層進入實作前，共同定義第一版的優先序
+- AI safety／系統架構相關的合作討論
 
 📧 **andy80116@gmail.com** ｜ **soulhome2222@gmail.com**
+🌐 官方網站：[sic-sit.onrender.com](https://sic-sit.onrender.com)
+
+我是獨立研究員，如果 SIC-VJ 對你有幫助，歡迎透過 PayPal（**andy80116@gmail.com**）捐款支持後續研究。
 
 ---
 
@@ -126,6 +130,11 @@ whichever comes first. Full text in `LICENSE` — the table above is a summary.
 **Commercial inquiries (SIC-VJflow).** Our current offering is custom integration of the core
 engine — that works today. This governance layer is still at research and spec-definition
 stage; whether and when it ships is undetermined, and it is not part of the current service
-scope or pricing. Conversations about the problem space are welcome.
+scope or pricing. Conversations about the problem space are welcome — including AI safety
+or systems architecture work.
 
 📧 **andy80116@gmail.com** ｜ **soulhome2222@gmail.com**
+🌐 **Official site**: [sic-sit.onrender.com](https://sic-sit.onrender.com)
+
+This is an independent researcher's project — if SIC-VJ is useful to you, donations via
+PayPal (**andy80116@gmail.com**) are welcome to support continued research.
